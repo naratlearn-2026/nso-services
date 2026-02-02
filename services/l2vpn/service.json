@@ -1,0 +1,20 @@
+{
+  "l2vpn:l2vpn-service": {
+    "service-name": "L2VPN-demo",
+    "endpoint": [
+      {
+        "name": "A",
+        "device": "ios-0",
+        "interface": "GigabitEthernet0/0",
+        "vlan-id": 100
+      },
+      {
+        "name": "B",
+        "device": "ios-1",
+        "interface": "GigabitEthernet0/0",
+        "vlan-id": 100
+      }
+    ]
+  }
+}
+
